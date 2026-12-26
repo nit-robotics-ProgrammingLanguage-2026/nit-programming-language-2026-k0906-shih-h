@@ -2,3 +2,5 @@
 aabc
 aaabc
 ababc
+abababc
+aaababc
