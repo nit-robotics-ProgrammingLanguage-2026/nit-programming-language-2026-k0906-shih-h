@@ -2,7 +2,7 @@
 
 #define MAX_TEXT_LEN 256
 
-int find_abc(const char *text)
+int find(const char *text)
 {
     int state = 0;
     int start_pos = 0;
@@ -27,7 +27,6 @@ int find_abc(const char *text)
             }
             else if (ch == 'a')
             {
-                /* 状態1で 'a' が来たら、この 'a' を先頭とする状態1に留まり開始位置を更新する */
                 state = 1;
                 start_pos = index + 1;
             }
@@ -68,7 +67,6 @@ int main(void)
         return 1;
     }
 
-    int pos = find_abc(text);
-    printf("%d", pos);
+    printf("%d\n", find(text));
     return 0;
 }
